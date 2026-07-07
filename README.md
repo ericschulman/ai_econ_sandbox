@@ -1,7 +1,15 @@
 
-# Selected Econometrics Projects
+# Econometrics + ML/AI Sandbox
 
-This repo contains a set of work-in-progress notebooks and scripts on econometric methods, simulation, and research design. The projects are mostly exploratory and were written to help me understand topics such as sensitivity to moment bias, hypothesis generation, structural breaks, and double/debiased machine learning.
+This repo is a sandbox of work-in-progress notebooks and scripts on econometric methods, simulation, and research design—mostly focused on how machine learning / AI interact with identification and inference. A common theme is: if you use ML/AI to select a model (or a hypothesis, or a breakpoint, or controls), what does valid inference look like afterward, and how should those choices be made transparent and interpretable?
+
+## About
+
+Much of the code here is exploratory: small simulations, partial implementations, and “scratchpad” experiments. The goal is not to be comprehensive or polished, but to document ideas I’m actively testing—especially around:
+- **inference after model selection** (structural breaks, max statistics, post-selection restrictions),
+- **sensitivity / robustness** to misspecification or biased moments,
+- **ML/AI-assisted workflows** for generating and comparing empirical specifications (and making those workflows auditable),
+- connecting these ideas back to standard econometric estimators (GMM/IV, TWFE, DML).
 
 ## Repository Structure
 
@@ -86,4 +94,4 @@ Relevant links:
 
 ## Status
 
-This repository is still under active development. Some files are polished enough to be used as examples, while others are rough notes or partial implementations intended mainly for learning, simulation, and intuition-building.
+Everything here is experimental. Some notebooks are closer to “worked examples,” while others are partial or messy by design. If you’re looking at a file and something seems under-specified, that’s usually because it’s a scratch implementation meant to clarify one idea at a time.
