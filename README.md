@@ -11,16 +11,6 @@ Much of the code here is exploratory: small simulations, partial implementations
 - **ML/AI-assisted workflows** for generating and comparing empirical specifications (and making those workflows auditable),
 - connecting these ideas back to standard econometric estimators (GMM/IV, TWFE, DML).
 
-## Repository Structure
-
-```text
-.
-├── hypothesis_generation/
-├── sensitivity/
-├── structural_breaks/
-└── double_ml/
-```
-
 ---
 
 ## `hypothesis_generation/`
